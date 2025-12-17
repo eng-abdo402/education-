@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar (Right) -->
+  <aside class="sidebar" id="sidebar">
+    <h2>Edu</h2>
+    <a href="#">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#register">Register</a>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+
+    <section class="hero">
+      <h1>Learn Anytime, Anywhere</h1>
+      <p>Simple education platform for students</p>
+    </section>
+
+    <section id="courses" class="courses">
+      <h2>Our Courses</h2>
+      <div class="cards">
+        <div class="card">Web Development</div>
+        <div class="card">Programming</div>
+        <div class="card">Databases</div>
+      </div>
+    </section>
+
+    <section id="register" class="register">
+      <h2>Student Registration</h2>
+
+      <form id="studentForm">
+        <input type="text" id="name" placeholder="Student Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="number" id="age" placeholder="Age">
+        <button type="submit">Register</button>
+      </form>
+
+      <div id="alertBox"></div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
